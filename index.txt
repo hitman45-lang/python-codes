@@ -12,6 +12,9 @@ git branch -M main
 #add changes
 git and filename
 
+#chcek status
+git status
+
 #send messages to github
 git commit -m "added index.txt file"
 

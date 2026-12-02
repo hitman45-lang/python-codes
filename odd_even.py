@@ -3,8 +3,8 @@
 
 # check even odd number
 num = int(input("enter any number :"))
-if (num / 2 == 0):
+if (num % 2 == 0):
     print("number", num, "is even")
 else:
     print("number", num, "is odd")
-    
+
